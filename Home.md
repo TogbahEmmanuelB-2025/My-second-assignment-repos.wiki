@@ -1,23 +1,7 @@
 # Movie Explorer Web Application
 
-Table of Contents
+Movie Explorer is a web-based movie discovery platform designed to help users explore trending, popular, and top-rated movies through an interactive and responsive interface. The application integrates with an external movie database API to deliver real-time movie information such as ratings, posters, descriptions, and release dates.
 
-Welcome to the Movie Explorer Wiki.
+Developed by NovaTech Digital Solutions, the platform demonstrates modern web development practices including API integration, responsive design, and clean user interface architecture.
 
-This documentation provides detailed information about the project, including setup instructions, usage guidelines, and contribution standards.
-
-Pages Included in this Wiki
-
-Project Name – Overview of the project
-
-Description – Detailed explanation of the application and its functionality
-
-Installation – Steps to install and run the project locally
-
-Usage – Instructions on how to use the application
-
-Contributing – Guidelines for contributing to the project
-
-Credits – Acknowledgements for technologies and resources used
-
-This documentation is intended for developers, contributors, and users who want to understand the system architecture and functionality of the Movie Explorer platform.
+The project serves as a demonstration of how web technologies can be combined to build a functional movie discovery platform for entertainment enthusiasts.
